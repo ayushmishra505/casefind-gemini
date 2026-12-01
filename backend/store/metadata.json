@@ -1,0 +1,210 @@
+{
+  "passages": [
+    {
+      "chunk_id": "SC_2014_ARNESHKUMAR__c0",
+      "doc_id": "SC_2014_ARNESHKUMAR",
+      "title": "Arnesh Kumar vs. State of Bihar (2014)",
+      "court": "Supreme Court of India",
+      "year": 2014,
+      "category": "Criminal / Bail",
+      "passage": "The petitioner apprehended arrest under Section 498A IPC and Section 4 of the Dowry Prohibition Act. The Supreme Court held that police officers shall not automatically arrest an accused when a case under Section 498A IPC is registered, especially for offences punishable with imprisonment up to seven years. Officers must satisfy themselves about the necessity of arrest under Section 41 CrPC and issue a notice of appearance under Section 41A CrPC. Magistrates must not authorize detention casually or mechanically."
+    },
+    {
+      "chunk_id": "SC_2013_LALITAKUMARI__c0",
+      "doc_id": "SC_2013_LALITAKUMARI",
+      "title": "Lalita Kumari vs. Govt. of U.P. (2013)",
+      "court": "Supreme Court of India",
+      "year": 2013,
+      "category": "Criminal Procedure",
+      "passage": "The Constitution Bench examined whether a police officer is bound to register a First Information Report (FIR) upon receiving information relating to the commission of a cognizable offence under Section 154 CrPC. The Court ruled that registration of an FIR is mandatory if the information discloses a cognizable offence, and no preliminary inquiry is permissible in such a situation. Preliminary inquiry is allowed only in limited categories like matrimonial disputes, commercial offences, medical negligence, or corruption cases."
+    },
+    {
+      "chunk_id": "SC_2015_SHREYASINGHAL__c0",
+      "doc_id": "SC_2015_SHREYASINGHAL",
+      "title": "Shreya Singhal vs. Union of India (2015)",
+      "court": "Supreme Court of India",
+      "year": 2015,
+      "category": "Cyber Law / Constitutional",
+      "passage": "Petitioners challenged Section 66A of the Information Technology Act, 2000, which criminalized sending offensive messages through communication services. The Supreme Court struck down Section 66A as unconstitutional for violating Article 19(1)(a) freedom of speech and expression. The Court distinguished between discussion, advocacy, and incitement, holding that vague terms like grossly offensive and menacing create a chilling effect on online speech. Intermediary liability under Section 79 was read down to require actual knowledge via court order or government notification."
+    },
+    {
+      "chunk_id": "SC_2020_ARJUNPANDITRAO__c0",
+      "doc_id": "SC_2020_ARJUNPANDITRAO",
+      "title": "Arjun Panditrao Khotkar vs. Kailash Kushanrao Gorantyal (2020)",
+      "court": "Supreme Court of India",
+      "year": 2020,
+      "category": "Evidence / Digital Forensics",
+      "passage": "The issue concerned admissibility of electronic records such as CCTV footage, mobile call logs, and digital documents under Section 65B of the Indian Evidence Act. The Supreme Court clarified that a certificate under Section 65B(4) is a mandatory condition precedent for admitting secondary electronic evidence. If the original device itself is produced in court, the certificate is unnecessary. Where a party cannot obtain the certificate despite best efforts from a third-party telecom or authority, the judge may summon the authority to produce it."
+    },
+    {
+      "chunk_id": "SC_2010_DAMODARPRABHU__c0",
+      "doc_id": "SC_2010_DAMODARPRABHU",
+      "title": "Damodar S. Prabhu vs. Sayed Babalal H. (2010)",
+      "court": "Supreme Court of India",
+      "year": 2010,
+      "category": "Financial / Cheque Bounce",
+      "passage": "In cases of dishonour of cheques due to insufficient funds under Section 138 of the Negotiable Instruments Act, 1881, the Supreme Court framed guidelines for compounding offences to reduce docket explosion. Parties are encouraged to settle cheque bounce disputes early at the trial stage without penalty, while delayed compounding at appellate or High Court stages attracts graded costs payable to the Legal Services Authority."
+    },
+    {
+      "chunk_id": "SC_2017_PUTTASWAMY__c0",
+      "doc_id": "SC_2017_PUTTASWAMY",
+      "title": "Justice K.S. Puttaswamy vs. Union of India (2017)",
+      "court": "Supreme Court of India",
+      "year": 2017,
+      "category": "Constitutional / Privacy",
+      "passage": "A nine-judge bench unanimously affirmed that the right to privacy is a fundamental right protected under Article 21 of the Constitution of India. Informational privacy, bodily autonomy, and protection of personal digital data fall within its ambit. Any state intrusion into privacy must satisfy a three-fold test: legality (existence of a law), legitimate state aim, and proportionality ensuring a rational nexus between the object and the means adopted."
+    },
+    {
+      "chunk_id": "SC_2022_SATENDERANTIL__c0",
+      "doc_id": "SC_2022_SATENDERANTIL",
+      "title": "Satender Kumar Antil vs. CBI (2022)",
+      "court": "Supreme Court of India",
+      "year": 2022,
+      "category": "Criminal / Bail",
+      "passage": "Reiterating the principle that bail is the rule and jail is the exception, the Supreme Court issued comprehensive directions to prevent unnecessary pretrial detention in India. Investigating agencies must comply with Section 41 and 41A CrPC, and bail applications should be disposed of within two weeks. Courts must consider default bail under Section 167(2) CrPC when the charge sheet is not filed within the statutory period of 60 or 90 days."
+    },
+    {
+      "chunk_id": "DEL_2021_CYBERFRAUD__c0",
+      "doc_id": "DEL_2021_CYBERFRAUD",
+      "title": "State vs. Rajesh Verma \u2014 Online Banking Phishing (2021)",
+      "court": "Delhi High Court",
+      "year": 2021,
+      "category": "Cyber Crime / Fraud",
+      "passage": "The accused operated a fraudulent call center impersonating bank officials to obtain OTPs and debit card credentials, siphoning funds across mule accounts. Charges were framed under Section 420 IPC for cheating and Sections 66C and 66D of the IT Act for identity theft and cheating by personation using computer resources. The High Court denied anticipatory bail citing organized digital financial fraud, forged KYC SIM cards, and the need for custodial interrogation to trace the money trail."
+    },
+    {
+      "chunk_id": "SC_2019_PAWANKUMAR__c0",
+      "doc_id": "SC_2019_PAWANKUMAR",
+      "title": "Pawan Kumar vs. State of Himachal Pradesh (2017)",
+      "court": "Supreme Court of India",
+      "year": 2017,
+      "category": "Criminal / Abetment",
+      "passage": "The court examined abetment of suicide under Section 306 IPC resulting from persistent eve-teasing and harassment. To establish abetment, the prosecution must prove a clear mens rea and active instigation or continuous course of conduct that leaves the victim with no other option. Mere casual remarks without proximate instigation do not attract conviction under Section 306 IPC."
+    },
+    {
+      "chunk_id": "SC_2020_INDOREDEV__c0",
+      "doc_id": "SC_2020_INDOREDEV",
+      "title": "Indore Development Authority vs. Manoharlal (2020)",
+      "court": "Supreme Court of India",
+      "year": 2020,
+      "category": "Property / Land Acquisition",
+      "passage": "Interpreting Section 24(2) of the Right to Fair Compensation and Transparency in Land Acquisition Act, 2013, the five-judge bench ruled that land acquisition proceedings lapse only if both conditions are unfulfilled: physical possession has not been taken AND compensation has not been paid. Tendering of compensation in the government treasury satisfies the requirement of payment, preventing retrospective invalidation of public infrastructure projects."
+    },
+    {
+      "chunk_id": "USR_2029_F3BBCE__c0",
+      "doc_id": "USR_2029_F3BBCE",
+      "title": "road",
+      "court": "Supreme Court of India",
+      "year": 2029,
+      "category": "Criminal / Investigation",
+      "passage": "gjdsklfjgk;dsfjg;dsfgsd"
+    },
+    {
+      "chunk_id": "USR_2023_362975__c0",
+      "doc_id": "USR_2023_362975",
+      "title": "pipeline",
+      "court": "Supreme Court of India",
+      "year": 2023,
+      "category": "Criminal / Investigation",
+      "passage": "this is pipe line fraud"
+    }
+  ],
+  "documents": {
+    "SC_2014_ARNESHKUMAR": {
+      "doc_id": "SC_2014_ARNESHKUMAR",
+      "title": "Arnesh Kumar vs. State of Bihar (2014)",
+      "court": "Supreme Court of India",
+      "year": 2014,
+      "category": "Criminal / Bail",
+      "text": "The petitioner apprehended arrest under Section 498A IPC and Section 4 of the Dowry Prohibition Act. The Supreme Court held that police officers shall not automatically arrest an accused when a case under Section 498A IPC is registered, especially for offences punishable with imprisonment up to seven years. Officers must satisfy themselves about the necessity of arrest under Section 41 CrPC and issue a notice of appearance under Section 41A CrPC. Magistrates must not authorize detention casually or mechanically."
+    },
+    "SC_2013_LALITAKUMARI": {
+      "doc_id": "SC_2013_LALITAKUMARI",
+      "title": "Lalita Kumari vs. Govt. of U.P. (2013)",
+      "court": "Supreme Court of India",
+      "year": 2013,
+      "category": "Criminal Procedure",
+      "text": "The Constitution Bench examined whether a police officer is bound to register a First Information Report (FIR) upon receiving information relating to the commission of a cognizable offence under Section 154 CrPC. The Court ruled that registration of an FIR is mandatory if the information discloses a cognizable offence, and no preliminary inquiry is permissible in such a situation. Preliminary inquiry is allowed only in limited categories like matrimonial disputes, commercial offences, medical negligence, or corruption cases."
+    },
+    "SC_2015_SHREYASINGHAL": {
+      "doc_id": "SC_2015_SHREYASINGHAL",
+      "title": "Shreya Singhal vs. Union of India (2015)",
+      "court": "Supreme Court of India",
+      "year": 2015,
+      "category": "Cyber Law / Constitutional",
+      "text": "Petitioners challenged Section 66A of the Information Technology Act, 2000, which criminalized sending offensive messages through communication services. The Supreme Court struck down Section 66A as unconstitutional for violating Article 19(1)(a) freedom of speech and expression. The Court distinguished between discussion, advocacy, and incitement, holding that vague terms like grossly offensive and menacing create a chilling effect on online speech. Intermediary liability under Section 79 was read down to require actual knowledge via court order or government notification."
+    },
+    "SC_2020_ARJUNPANDITRAO": {
+      "doc_id": "SC_2020_ARJUNPANDITRAO",
+      "title": "Arjun Panditrao Khotkar vs. Kailash Kushanrao Gorantyal (2020)",
+      "court": "Supreme Court of India",
+      "year": 2020,
+      "category": "Evidence / Digital Forensics",
+      "text": "The issue concerned admissibility of electronic records such as CCTV footage, mobile call logs, and digital documents under Section 65B of the Indian Evidence Act. The Supreme Court clarified that a certificate under Section 65B(4) is a mandatory condition precedent for admitting secondary electronic evidence. If the original device itself is produced in court, the certificate is unnecessary. Where a party cannot obtain the certificate despite best efforts from a third-party telecom or authority, the judge may summon the authority to produce it."
+    },
+    "SC_2010_DAMODARPRABHU": {
+      "doc_id": "SC_2010_DAMODARPRABHU",
+      "title": "Damodar S. Prabhu vs. Sayed Babalal H. (2010)",
+      "court": "Supreme Court of India",
+      "year": 2010,
+      "category": "Financial / Cheque Bounce",
+      "text": "In cases of dishonour of cheques due to insufficient funds under Section 138 of the Negotiable Instruments Act, 1881, the Supreme Court framed guidelines for compounding offences to reduce docket explosion. Parties are encouraged to settle cheque bounce disputes early at the trial stage without penalty, while delayed compounding at appellate or High Court stages attracts graded costs payable to the Legal Services Authority."
+    },
+    "SC_2017_PUTTASWAMY": {
+      "doc_id": "SC_2017_PUTTASWAMY",
+      "title": "Justice K.S. Puttaswamy vs. Union of India (2017)",
+      "court": "Supreme Court of India",
+      "year": 2017,
+      "category": "Constitutional / Privacy",
+      "text": "A nine-judge bench unanimously affirmed that the right to privacy is a fundamental right protected under Article 21 of the Constitution of India. Informational privacy, bodily autonomy, and protection of personal digital data fall within its ambit. Any state intrusion into privacy must satisfy a three-fold test: legality (existence of a law), legitimate state aim, and proportionality ensuring a rational nexus between the object and the means adopted."
+    },
+    "SC_2022_SATENDERANTIL": {
+      "doc_id": "SC_2022_SATENDERANTIL",
+      "title": "Satender Kumar Antil vs. CBI (2022)",
+      "court": "Supreme Court of India",
+      "year": 2022,
+      "category": "Criminal / Bail",
+      "text": "Reiterating the principle that bail is the rule and jail is the exception, the Supreme Court issued comprehensive directions to prevent unnecessary pretrial detention in India. Investigating agencies must comply with Section 41 and 41A CrPC, and bail applications should be disposed of within two weeks. Courts must consider default bail under Section 167(2) CrPC when the charge sheet is not filed within the statutory period of 60 or 90 days."
+    },
+    "DEL_2021_CYBERFRAUD": {
+      "doc_id": "DEL_2021_CYBERFRAUD",
+      "title": "State vs. Rajesh Verma \u2014 Online Banking Phishing (2021)",
+      "court": "Delhi High Court",
+      "year": 2021,
+      "category": "Cyber Crime / Fraud",
+      "text": "The accused operated a fraudulent call center impersonating bank officials to obtain OTPs and debit card credentials, siphoning funds across mule accounts. Charges were framed under Section 420 IPC for cheating and Sections 66C and 66D of the IT Act for identity theft and cheating by personation using computer resources. The High Court denied anticipatory bail citing organized digital financial fraud, forged KYC SIM cards, and the need for custodial interrogation to trace the money trail."
+    },
+    "SC_2019_PAWANKUMAR": {
+      "doc_id": "SC_2019_PAWANKUMAR",
+      "title": "Pawan Kumar vs. State of Himachal Pradesh (2017)",
+      "court": "Supreme Court of India",
+      "year": 2017,
+      "category": "Criminal / Abetment",
+      "text": "The court examined abetment of suicide under Section 306 IPC resulting from persistent eve-teasing and harassment. To establish abetment, the prosecution must prove a clear mens rea and active instigation or continuous course of conduct that leaves the victim with no other option. Mere casual remarks without proximate instigation do not attract conviction under Section 306 IPC."
+    },
+    "SC_2020_INDOREDEV": {
+      "doc_id": "SC_2020_INDOREDEV",
+      "title": "Indore Development Authority vs. Manoharlal (2020)",
+      "court": "Supreme Court of India",
+      "year": 2020,
+      "category": "Property / Land Acquisition",
+      "text": "Interpreting Section 24(2) of the Right to Fair Compensation and Transparency in Land Acquisition Act, 2013, the five-judge bench ruled that land acquisition proceedings lapse only if both conditions are unfulfilled: physical possession has not been taken AND compensation has not been paid. Tendering of compensation in the government treasury satisfies the requirement of payment, preventing retrospective invalidation of public infrastructure projects."
+    },
+    "USR_2029_F3BBCE": {
+      "doc_id": "USR_2029_F3BBCE",
+      "title": "road",
+      "court": "Supreme Court of India",
+      "year": 2029,
+      "category": "Criminal / Investigation",
+      "text": "gjdsklfjgk;dsfjg;dsfgsd"
+    },
+    "USR_2023_362975": {
+      "doc_id": "USR_2023_362975",
+      "title": "pipeline",
+      "court": "Supreme Court of India",
+      "year": 2023,
+      "category": "Criminal / Investigation",
+      "text": "this is pipe line fraud"
+    }
+  }
+}
